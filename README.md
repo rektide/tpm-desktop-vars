@@ -28,3 +28,17 @@ set -g @plugin 'rektide/tpm-niri'
 ```
 
 Reload tmux (`prefix + I` to install, or restart tmux).
+
+## Local development
+
+Symlink the checkout into your TPM plugins directory so the plugin manager sees it as installed:
+
+```sh
+ln -s ~/src/tpm-niri ~/.local/share/tmux/plugins/tpm-niri
+```
+
+Then reload tmux config:
+
+```sh
+tmux source-file ~/.tmux.conf
+```
